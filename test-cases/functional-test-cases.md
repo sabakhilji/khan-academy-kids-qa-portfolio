@@ -22,9 +22,9 @@
 
 **Expected Result:** The activity opens successfully and displays the letter-drawing exercise.
 
-**Actual Result:** Not tested.
+**Actual Result:** The English letter-drawing activity opened successfully and displayed the exercise.
 
-**Status:** Not Run
+**Status:** Pass
 
 ---
 
@@ -41,9 +41,9 @@
 
 **Expected Result:** The audio plays clearly and corresponds to the learning activity.
 
-**Actual Result:** Audio worked during the initial exploration.
+**Actual Result:** Audio worked during the letter-drawing activity.
 
-**Status:** Pass – Initial Check
+**Status:** Pass
 
 ---
 
