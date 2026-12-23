@@ -61,9 +61,9 @@
 
 **Expected Result:** The application recognizes or accepts the correct attempt and provides appropriate feedback.
 
-**Actual Result:** Not tested.
+**Actual Result:** The application correctly recognized the letter, provided positive feedback, and automatically moved to the next activity.
 
-**Status:** Not Run
+**Status:** Pass
 
 ---
 
@@ -81,9 +81,9 @@
 
 **Expected Result:** The application handles the incorrect attempt appropriately and provides feedback or guidance.
 
-**Actual Result:** Not tested.
+**Actual Result:** The activity displayed a letter-tracing path and waited for the user to trace it correctly. The interaction made it difficult to submit an incorrect attempt. No additional instructional cues were observed explaining how to complete the tracing activity.
 
-**Status:** Not Run
+**Status:** Blocked – Incorrect attempt could not be performed.
 
 ---
 
