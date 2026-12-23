@@ -1,0 +1,106 @@
+
+# Functional Test Cases – Khan Academy Kids
+
+**Platform:** Android  
+**Device:** Samsung Galaxy S25  
+**Application:** Khan Academy Kids  
+**Test Type:** Manual Functional Testing  
+**Status:** Not Run
+
+## Test Case 1: Open English Letter-Drawing Activity
+
+**Test Case ID:** TC-FUNC-001
+
+**Objective:** Verify that the user can open the English letter-drawing activity.
+
+**Preconditions:** The application is installed and launched.
+
+**Steps:**
+1. Navigate to the English learning section.
+2. Locate the letter-drawing activity.
+3. Tap the activity to open it.
+
+**Expected Result:** The activity opens successfully and displays the letter-drawing exercise.
+
+**Actual Result:** Not tested.
+
+**Status:** Not Run
+
+---
+
+## Test Case 2: Check Audio Playback
+
+**Test Case ID:** TC-FUNC-002
+
+**Objective:** Verify that audio plays during the letter-drawing activity.
+
+**Steps:**
+1. Open the letter-drawing activity.
+2. Tap the audio or pronunciation control, if available.
+3. Listen to the audio.
+
+**Expected Result:** The audio plays clearly and corresponds to the learning activity.
+
+**Actual Result:** Audio worked during the initial exploration.
+
+**Status:** Pass – Initial Check
+
+---
+
+## Test Case 3: Complete a Correct Letter-Drawing Attempt
+
+**Test Case ID:** TC-FUNC-003
+
+**Objective:** Verify the activity's response to a correct letter-drawing attempt.
+
+**Steps:**
+1. Open the letter-drawing activity.
+2. Follow the on-screen instructions.
+3. Draw the requested letter correctly.
+4. Observe the application's response.
+
+**Expected Result:** The application recognizes or accepts the correct attempt and provides appropriate feedback.
+
+**Actual Result:** Not tested.
+
+**Status:** Not Run
+
+---
+
+## Test Case 4: Submit an Incorrect Letter-Drawing Attempt
+
+**Test Case ID:** TC-FUNC-004
+
+**Objective:** Verify how the activity responds to an incorrect attempt.
+
+**Steps:**
+1. Open the letter-drawing activity.
+2. Draw a clearly incorrect letter or shape.
+3. Submit the attempt, if required.
+4. Observe the application's response.
+
+**Expected Result:** The application handles the incorrect attempt appropriately and provides feedback or guidance.
+
+**Actual Result:** Not tested.
+
+**Status:** Not Run
+
+---
+
+## Test Case 5: Retry After an Incorrect Attempt
+
+**Test Case ID:** TC-FUNC-005
+
+**Objective:** Verify whether the user can retry after an incorrect attempt.
+
+**Steps:**
+1. Open the letter-drawing activity.
+2. Submit an incorrect attempt.
+3. Look for an opportunity to try again.
+4. Attempt the letter again.
+
+**Expected Result:** If retry is supported, the user can attempt the activity again without an application error.
+
+**Actual Result:** Not tested.
+
+**Status:** Not Run
