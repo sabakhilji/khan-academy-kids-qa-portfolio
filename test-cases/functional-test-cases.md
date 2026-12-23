@@ -101,6 +101,8 @@
 
 **Expected Result:** If retry is supported, the user can attempt the activity again without an application error.
 
-**Actual Result:** Not tested.
+**Actual Result:** When tracing was stopped midway, the application waited without displaying hints or additional feedback. Tapping the character prompted the user to trace it again.
+**Status:** Pass – Observed retry interaction
+
 
 **Status:** Not Run
