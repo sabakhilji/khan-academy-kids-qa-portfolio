@@ -170,4 +170,26 @@
 
 **Status:** Pass
 
+---
+
+## Test Case 9: Verify Screen Orientation
+
+**Test Case ID:** TC-FUNC-009
+
+**Objective:** Verify application behaviour in portrait and landscape orientations.
+
+**Steps:**
+1. Enable Auto Rotate on the Android device.
+2. Open Khan Academy Kids.
+3. Hold the device in portrait orientation.
+4. Observe the application layout.
+5. Rotate the device to landscape orientation.
+6. Observe the application layout again.
+
+**Expected Result:** The application should display its supported orientation correctly without layout issues or interrupted interactions.
+
+**Actual Result:** The application worked in landscape orientation but did not function in portrait orientation. The app was usable after rotating the device to landscape.
+
+**Status:** Pass – Landscape orientation supported; portrait not supported
+
 
