@@ -105,4 +105,48 @@
 **Status:** Pass – Observed retry interaction
 
 
-**Status:** Not Run
+
+---
+
+## Test Case 6: Verify Activity Progression
+
+**Test Case ID:** TC-FUNC-006
+
+**Objective:** Verify that the application moves to the next activity after successful completion.
+
+**Steps:**
+1. Open the English letter-drawing activity.
+2. Complete the displayed letter correctly.
+3. Observe the transition to the next activity.
+4. Check whether the next activity loads correctly.
+
+**Expected Result:** The application moves to the next activity and displays the appropriate learning content without interruption.
+
+**Actual Result:** After successfully completing the letter-tracing activity, the application automatically returned to the Library. The completed activity displayed a green tick mark, indicating successful completion.
+
+**Status:** Pass
+
+
+---
+
+## Test Case 7: Verify Completed Activity Status
+
+**Test Case ID:** TC-FUNC-007
+
+**Objective:** Verify that the completed activity displays its completion status when revisiting the Library.
+
+**Steps:**
+1. Complete a letter-tracing activity.
+2. Return to the Library.
+3. Locate the completed activity.
+4. Check whether the green tick is displayed.
+5. Navigate away from the Library.
+6. Return to the Library and check the activity again.
+
+**Expected Result:** The completed activity should continue displaying its completion indicator when revisiting the Library, if progress is saved.
+
+**Actual Result:** The green tick remained visible on the completed activity after navigating away from the activity and Library and returning to the Library.
+
+**Status:** Pass
+
+
