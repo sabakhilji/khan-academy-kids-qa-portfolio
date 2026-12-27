@@ -21,3 +21,21 @@ The application waits for the learner to complete the tracing interaction and al
 **Classification:** Usability observation – Further investigation needed
 
 **Status:** No confirmed defect.
+
+---
+
+## Observation 2: Screen Orientation
+
+**Area:** Application Compatibility – Android
+
+**Device:** Samsung Galaxy S25
+
+**Observation:**
+The application functioned only in landscape orientation during testing. It did not function in portrait orientation.
+
+**Impact to Investigate:**
+Users holding their devices in portrait orientation may initially find the application difficult to use.
+
+**Classification:** Compatibility and usability observation
+
+**Status:** Further investigation needed. Intended orientation behaviour not confirmed.
