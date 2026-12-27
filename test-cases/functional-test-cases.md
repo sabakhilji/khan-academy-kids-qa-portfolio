@@ -148,5 +148,26 @@
 **Actual Result:** The green tick remained visible on the completed activity after navigating away from the activity and Library and returning to the Library.
 
 **Status:** Pass
+---
+
+## Test Case 8: Verify Progress After Application Reopening
+
+**Test Case ID:** TC-FUNC-008
+
+**Objective:** Verify whether completed activity progress persists after closing and reopening the application.
+
+**Steps:**
+1. Complete a letter-tracing activity.
+2. Confirm that the green tick appears in the Library.
+3. Completely close the application.
+4. Reopen Khan Academy Kids.
+5. Navigate to the Library.
+6. Check the completion indicator.
+
+**Expected Result:** The completed activity should continue displaying its green tick after reopening the application.
+
+**Actual Result:** After completely closing and reopening the application, the previously completed activity still displayed its green tick in the Library.
+
+**Status:** Pass
 
 
