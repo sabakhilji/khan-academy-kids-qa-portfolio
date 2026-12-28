@@ -27,3 +27,27 @@
 **Actual Result:** When the learner exited the letter-tracing activity before completion and closed the application, reopening the activity started the exercise from the beginning.
 
 **Status:** Pass – Activity restarted successfully.
+
+
+---
+
+## Test Case 2: Reopen a Completed Activity
+
+**Test Case ID:** TC-NEG-002
+
+**Objective:** Verify application behaviour when reopening an already completed letter-tracing activity.
+
+**Steps:**
+1. Complete a letter-tracing activity.
+2. Confirm that the green tick appears in the Library.
+3. Close the application.
+4. Reopen Khan Academy Kids.
+5. Navigate to the same activity.
+6. Observe whether the activity resumes or starts again.
+
+**Expected Result:** The application should reopen the activity without errors and handle the previous completion status consistently.
+
+**Actual Result:** The green tick remained visible in the Library, but reopening the activity started the letter-tracing exercise from the beginning.
+
+**Status:** Pass – Observed behaviour documented.
+
