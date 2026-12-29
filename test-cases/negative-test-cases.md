@@ -70,9 +70,9 @@
 
 **Expected Result:** The application should continue functioning normally when muted and play audio when media volume is restored.
 
-**Actual Result:** The activity continued functioning normally when device media volume was set to zero. No message or visual indication was displayed to inform the user that the device volume was muted.
+**Actual Result:** When the device media volume was set to zero, the activity continued working, but no warning or visual indication appeared. After restoring the media volume, audio playback worked normally again.
 
-**Status:** Pass – Observed behaviour documented.
+**Status:** Pass
 
 **Status:** Pass – Observed behaviour documented.
 
