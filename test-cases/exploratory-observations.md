@@ -60,3 +60,22 @@ The original completion indicator remained visible despite the repeated activity
 
 
 **Status:** Further investigation needed. Intended orientation behaviour not confirmed.
+
+---
+
+## Observation 4: Audio When Device Is Muted
+
+**Area:** Audio and User Feedback
+
+**Observation:**
+When device media volume was set to zero, the letter-tracing activity continued functioning normally. However, the application did not display any message or visual indication informing the user that the device was muted.
+
+**Expected Behaviour to Investigate:**
+Consider whether visual feedback could help young learners understand when audio is unavailable because their device is muted.
+
+**Actual Behaviour:**
+The activity continued without sound or additional visual feedback.
+
+**Classification:** Usability observation – Audio feedback
+
+**Status:** No confirmed defect.
