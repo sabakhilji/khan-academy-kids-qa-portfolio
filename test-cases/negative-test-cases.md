@@ -51,5 +51,28 @@
 
 **Status:** Pass – Observed behaviour documented.
 
+
+---
+
+## Test Case 3: Verify Audio When Device Is Muted
+
+**Test Case ID:** TC-NEG-003
+
+**Objective:** Verify application behaviour when device media volume is muted.
+
+**Steps:**
+1. Open the letter-tracing activity.
+2. Set device media volume to zero.
+3. Tap the audio or pronunciation control.
+4. Observe the application.
+5. Increase media volume.
+6. Test audio playback again.
+
+**Expected Result:** The application should continue functioning normally when muted and play audio when media volume is restored.
+
+**Actual Result:** The activity continued functioning normally when device media volume was set to zero. No message or visual indication was displayed to inform the user that the device volume was muted.
+
+**Status:** Pass – Observed behaviour documented.
+
 **Status:** Pass – Observed behaviour documented.
 
