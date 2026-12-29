@@ -116,5 +116,26 @@
 **Actual Result:** Not tested.
 
 **Status:** Not Run
+
+## Test Case 6: Verify Activity Behaviour When Internet Is Disconnected
+
+**Test Case ID:** TC-NEG-006
+
+**Objective:** Verify how the letter-tracing activity behaves when the internet connection is lost.
+
+**Steps:**
+1. Open Khan Academy Kids.
+2. Start a letter-tracing activity.
+3. Turn off Wi-Fi and mobile data.
+4. Continue the activity.
+5. Observe whether the activity continues working.
+6. Try navigating back to the Library.
+7. Observe any error messages or loading indicators.
+
+**Expected Result:** The app should handle the loss of internet connectivity gracefully without crashing.
+
+**Actual Result:** After Wi-Fi and mobile data were turned off, the app played a verbal message explaining that the internet connection was unavailable. It suggested asking a grown-up for help or navigating to the Library. The Library remained accessible in offline mode, and the word "Offline" was highlighted on the Library page.
+
+**Status:** Pass
 **Status:** Pass – Observed behaviour documented.
 
