@@ -78,4 +78,12 @@ The activity continued without sound or additional visual feedback.
 
 **Classification:** Usability observation – Audio feedback
 
+### 5. Offline Mode and Network Disconnection
+
+**Observation:** When the internet connection was disabled, the app provided verbal guidance explaining that Wi-Fi or internet was unavailable. The Library remained accessible, and an "Offline" indicator was highlighted on the Library page.
+
+**Category:** Network connectivity and offline usability
+
+**Result:** Positive observation – The app provided audio and visual feedback and allowed access to the Library while offline.
+
 **Status:** No confirmed defect.
