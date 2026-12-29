@@ -38,4 +38,25 @@ Users holding their devices in portrait orientation may initially find the appli
 
 **Classification:** Compatibility and usability observation
 
+
+---
+
+## Observation 3: Completed Activity Reopened
+
+**Area:** Activity Progress and Completion Status
+
+**Observation:**
+When a previously completed letter-tracing activity was reopened, the exercise started from the beginning. The learner could repeat the activity. After exiting without completing it again, the green completion tick remained visible in the Library.
+
+**Expected Behaviour to Investigate:**
+Determine whether the application intentionally retains the original completion status when a learner repeats but does not complete an activity again.
+
+**Actual Behaviour:**
+The original completion indicator remained visible despite the repeated activity being left incomplete.
+
+**Classification:** Progress tracking and usability observation
+
+**Status:** No confirmed defect.
+
+
 **Status:** Further investigation needed. Intended orientation behaviour not confirmed.
