@@ -93,5 +93,28 @@
 **Actual Result:** After returning to Khan Academy Kids, the letter-tracing activity reopened normally from the beginning. The app did not return to the Library. After completing the activity again, the app navigated back to the Library.
 
 **Status:** Pass
+
+## Test Case 5: Verify Activity Behaviour During an Incoming Phone Call
+
+**Test Case ID:** TC-NEG-005
+
+**Objective:** Verify that the activity handles an incoming phone call without crashing or losing its state unexpectedly.
+
+**Precondition:** The device has an active SIM or calling service.
+
+**Steps:**
+1. Open Khan Academy Kids.
+2. Start a letter-tracing activity.
+3. Begin tracing a letter without completing it.
+4. Receive an incoming phone call.
+5. Answer or dismiss the call.
+6. Return to Khan Academy Kids.
+7. Observe the activity.
+
+**Expected Result:** The app should return without crashing and handle the interrupted activity consistently.
+
+**Actual Result:** Not tested.
+
+**Status:** Not Run
 **Status:** Pass – Observed behaviour documented.
 
