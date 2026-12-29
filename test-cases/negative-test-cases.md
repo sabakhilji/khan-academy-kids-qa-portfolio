@@ -74,5 +74,24 @@
 
 **Status:** Pass
 
+## Test Case 4: Verify Activity Behaviour After App Interruption
+
+**Test Case ID:** TC-NEG-004
+
+**Objective:** Verify that the activity behaves correctly when interrupted by navigating to another app.
+
+**Steps:**
+1. Open the letter-tracing activity.
+2. Start tracing a letter.
+3. Press the Home button or swipe up to leave the app.
+4. Open another application briefly.
+5. Return to Khan Academy Kids.
+6. Observe the activity.
+
+**Expected Result:** The application should return without crashing and handle the interrupted activity consistently.
+
+**Actual Result:** After returning to Khan Academy Kids, the letter-tracing activity reopened normally from the beginning. The app did not return to the Library. After completing the activity again, the app navigated back to the Library.
+
+**Status:** Pass
 **Status:** Pass – Observed behaviour documented.
 
