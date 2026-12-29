@@ -47,7 +47,9 @@
 
 **Expected Result:** The application should reopen the activity without errors and handle the previous completion status consistently.
 
-**Actual Result:** The green tick remained visible in the Library, but reopening the activity started the letter-tracing exercise from the beginning.
+**Actual Result:** The completed activity reopened from the beginning. The learner could repeat the exercise. After exiting without completing it again, the green tick remained visible in the Library.
+
+**Status:** Pass – Observed behaviour documented.
 
 **Status:** Pass – Observed behaviour documented.
 
