@@ -219,5 +219,25 @@
 **Actual Result:** After locking and unlocking the device, Khan Academy Kids continued working normally. No crashes, freezing, or unexpected behaviour were observed.
 
 **Status:** Pass
+
+## Test Case 11: Verify Android Back Navigation During an Activity
+
+**Test Case ID:** TC-NEG-011
+
+**Objective:** Verify that the app handles the Android Back gesture while a learning activity is in progress.
+
+**Steps:**
+1. Open Khan Academy Kids.
+2. Navigate to the Library.
+3. Open a letter-tracing activity.
+4. Start tracing a letter without completing it.
+5. Use the Android Back gesture or Back button.
+6. Observe the app's behaviour.
+
+**Expected Result:** The app should handle the Back action without crashing or freezing and navigate appropriately.
+
+**Actual Result:** Pressing the Android Back button caused the app to exit, regardless of whether the user was on the Home page, Library page, or inside a letter-tracing activity.
+
+**Status:** Observed – Expected behaviour requires further investigation.
 **Status:** Pass – Observed behaviour documented.
 
