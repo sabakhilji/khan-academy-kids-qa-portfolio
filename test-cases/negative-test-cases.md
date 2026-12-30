@@ -236,8 +236,11 @@
 
 **Expected Result:** The app should handle the Back action without crashing or freezing and navigate appropriately.
 
-**Actual Result:** Pressing the Android Back button caused the app to exit, regardless of whether the user was on the Home page, Library page, or inside a letter-tracing activity.
+**Actual Result:** Pressing the Android Back button caused Khan Academy Kids to exit immediately and return to the device home screen. No confirmation message appeared. This behaviour occurred on the Home page, Library page, and letter-tracing activity.
 
 **Status:** Observed – Expected behaviour requires further investigation.
 
+
+
+**Status:** Observed – Expected behaviour requires further investigation.
 
