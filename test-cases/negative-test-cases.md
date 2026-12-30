@@ -137,5 +137,26 @@
 **Actual Result:** After Wi-Fi and mobile data were turned off, the app played a verbal message explaining that the internet connection was unavailable. It suggested asking a grown-up for help or navigating to the Library. The Library remained accessible in offline mode, and the word "Offline" was highlighted on the Library page.
 
 **Status:** Pass
+
+## Test Case 7: Verify App Behaviour After Internet Connection Is Restored
+
+**Test Case ID:** TC-NEG-007
+
+**Objective:** Verify that the app handles restored internet connectivity correctly after being used offline.
+
+**Steps:**
+1. Open Khan Academy Kids.
+2. Turn off Wi-Fi and mobile data.
+3. Navigate to the Library.
+4. Confirm that the Offline indicator is displayed.
+5. Turn Wi-Fi or mobile data back on.
+6. Return to the Library.
+7. Observe whether the Offline indicator disappears and online functionality is restored.
+
+**Expected Result:** The app should recognize the restored internet connection and return to online mode without crashing.
+
+**Actual Result:** After Wi-Fi or mobile data was restored, the Offline indicator disappeared from the Library page, indicating that the app had recognized the restored internet connection.
+
+**Status:** Pass
 **Status:** Pass – Observed behaviour documented.
 
