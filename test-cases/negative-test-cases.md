@@ -239,5 +239,5 @@
 **Actual Result:** Pressing the Android Back button caused the app to exit, regardless of whether the user was on the Home page, Library page, or inside a letter-tracing activity.
 
 **Status:** Observed – Expected behaviour requires further investigation.
-**Status:** Pass – Observed behaviour documented.
+
 
