@@ -158,5 +158,25 @@
 **Actual Result:** After Wi-Fi or mobile data was restored, the Offline indicator disappeared from the Library page, indicating that the app had recognized the restored internet connection.
 
 **Status:** Pass
+
+## Test Case 8: Verify Rapid Navigation Between Screens
+
+**Test Case ID:** TC-NEG-008
+
+**Objective:** Verify that the app handles repeated navigation between the Library and activity screens.
+
+**Steps:**
+1. Open Khan Academy Kids.
+2. Navigate to the Library.
+3. Open a letter-tracing activity.
+4. Return to the Library before completing the activity.
+5. Repeat these steps several times.
+6. Observe the app's behaviour.
+
+**Expected Result:** The app should navigate between screens smoothly without crashing, freezing, or displaying incorrect screen content.
+
+**Actual Result:** The app navigated between the Library and letter-tracing activity normally during all five attempts. No freezing, crashes, delays, or unexpected screen behaviour were observed.
+
+**Status:** Pass
 **Status:** Pass – Observed behaviour documented.
 
