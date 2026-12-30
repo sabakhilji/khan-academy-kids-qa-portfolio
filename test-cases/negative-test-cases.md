@@ -194,8 +194,8 @@
 
 **Expected Result:** The app should open the activity normally without creating duplicate screens, freezing, or crashing.
 
-**Actual Result:** Not tested.
+**Actual Result:** After tapping the letter-tracing activity several times quickly, the app opened the activity normally once. No duplicate screens, freezing, or unexpected behaviour were observed.
 
-**Status:** Not Run
+**Status:** Pass
 **Status:** Pass – Observed behaviour documented.
 
