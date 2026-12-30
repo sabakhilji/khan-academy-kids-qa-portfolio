@@ -178,5 +178,24 @@
 **Actual Result:** The app navigated between the Library and letter-tracing activity normally during all five attempts. No freezing, crashes, delays, or unexpected screen behaviour were observed.
 
 **Status:** Pass
+
+## Test Case 9: Verify Behaviour When an Activity Is Tapped Repeatedly
+
+**Test Case ID:** TC-NEG-009
+
+**Objective:** Verify that repeated rapid taps on an activity do not cause unexpected navigation or duplicate activity screens.
+
+**Steps:**
+1. Open Khan Academy Kids.
+2. Navigate to the Library.
+3. Select a letter-tracing activity.
+4. Quickly tap the activity several times while it is opening.
+5. Observe the app's behaviour.
+
+**Expected Result:** The app should open the activity normally without creating duplicate screens, freezing, or crashing.
+
+**Actual Result:** Not tested.
+
+**Status:** Not Run
 **Status:** Pass – Observed behaviour documented.
 
