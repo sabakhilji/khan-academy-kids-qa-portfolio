@@ -197,5 +197,27 @@
 **Actual Result:** After tapping the letter-tracing activity several times quickly, the app opened the activity normally once. No duplicate screens, freezing, or unexpected behaviour were observed.
 
 **Status:** Pass
+
+## Test Case 10: Verify Activity Behaviour When Device Screen Is Locked
+
+**Test Case ID:** TC-NEG-010
+
+**Objective:** Verify that the app handles screen locking and unlocking during an active learning activity.
+
+**Steps:**
+1. Open Khan Academy Kids.
+2. Start a letter-tracing activity.
+3. Begin tracing a letter without completing it.
+4. Press the device power button to lock the screen.
+5. Wait approximately 10 seconds.
+6. Unlock the device.
+7. Return to Khan Academy Kids.
+8. Observe the activity.
+
+**Expected Result:** The app should return without crashing and handle the interrupted activity consistently.
+
+**Actual Result:** After locking and unlocking the device, Khan Academy Kids continued working normally. No crashes, freezing, or unexpected behaviour were observed.
+
+**Status:** Pass
 **Status:** Pass – Observed behaviour documented.
 
